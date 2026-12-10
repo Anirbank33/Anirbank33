@@ -1,7 +1,7 @@
 <div align="center">
 
 # Anirban Kar
-### Software Engineer — Full-Stack & Frontend (JavaScript & TypeScript)
+### Software Engineer — Full-Stack & Frontend (JavaScript & TypeScript & Java)
 
 📍 Bengaluru, India &nbsp;•&nbsp; **Open to Remote Engineering Opportunities (India & Worldwide)**
 
